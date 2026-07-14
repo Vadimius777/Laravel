@@ -5,5 +5,5 @@ namespace App\Http\Controllers;
 abstract class Controller
 {
 // hi
-piblic hello ();
+
 }
